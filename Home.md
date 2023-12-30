@@ -30,7 +30,7 @@ query getAllEvents($where: EventFilter) {
   "where": {
     "user": {
       "name": {
-        "eq": "richard chou"
+        "matches": "richard chou"
       }
     }
   }
