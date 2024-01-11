@@ -43,4 +43,11 @@ query getAllEvents($where: EventFilter) {
     }
   }
 }
+
+
+*[_type == "event" && references(*[_type=="category" && title == 'outdoor']._id)] {
+
+  slug,
+  categories[] ->
+}
 ```
