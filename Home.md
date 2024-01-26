@@ -11,8 +11,13 @@ query getAllUsers($where: UserFilter) {
 
 {
   "where": {
-    "name": {
-      "matches": "richard chouz"
+    "user": {
+      "email": {
+        "eq": "konami99@hotmail.com"
+      }
+    },
+    "status": {
+      "eq": "approved"
     }
   }
 }
