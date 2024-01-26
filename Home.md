@@ -44,9 +44,8 @@ query getAllEvents($where: EventFilter) {
   }
 }
 
-
-*[_type == "event" && references(*[_type=="category" && title == 'outdoor']._id)] {
-
+*[_type == "event" && status=="pending" && references(*[_type=="category" && title == 'outdoor']._id)] {
+  status,
   slug,
   categories[] ->
 }
